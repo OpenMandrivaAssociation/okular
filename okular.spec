@@ -6,7 +6,7 @@
 
 Summary:	A universal document viewer
 Name:		okular
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 %if 0%{?git:1}
 Source0:	https://invent.kde.org/graphics/okular/-/archive/%{gitbranch}/okular-%{gitbranchd}.tar.bz2#/okular-%{git}.tar.bz2
@@ -51,7 +51,6 @@ BuildRequires:	cmake(KF6WindowSystem)
 BuildRequires:	cmake(KF6Kirigami2)
 BuildRequires:	cmake(KF6TextWidgets)
 BuildRequires:	cmake(KF6DocTools)
-BuildRequires:	cmake(Phonon4Qt6)
 BuildRequires:	cmake(Qca-qt6)
 BuildRequires:	cmake(KExiv2Qt6)
 BuildRequires:	cmake(KF6Purpose)
@@ -407,7 +406,7 @@ XPS display support for Okular.
 
 #------------------------------------------------
 
-%define okularcore_major 4
+%define okularcore_major 5
 %define libokularcore %mklibname Okular6Core
 
 %package -n %{libokularcore}
