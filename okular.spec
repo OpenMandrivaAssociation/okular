@@ -54,6 +54,7 @@ BuildRequires:	cmake(KF6DocTools)
 BuildRequires:	cmake(Qca-qt6)
 BuildRequires:	cmake(KExiv2Qt6)
 BuildRequires:	cmake(KF6Purpose)
+BuildRequires:	cmake(KF6I18n)
 BuildRequires:	pkgconfig(libmarkdown)
 Provides:	%{name}-ui = %{EVRD}
 Requires:	%{name}-common = %{EVRD}
